@@ -1,0 +1,13 @@
+*.zip
+.superpowers/
+
+# OS / editor temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Logs
+*.log
