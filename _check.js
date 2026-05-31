@@ -38,7 +38,7 @@ if (html) {
   });
 
   [
-    "霓虹忍者：影潮",
+    "断线殖民地",
     "gameCanvas",
     "localStorage",
     "哎呀，出错了，请重启试试吧~",
@@ -54,11 +54,16 @@ if (html) {
     "requestAnimationFrame",
     "VISUAL_ENTRY_AUDIT",
     "playSyntheticSound",
+    "state.world",
+    "state.camera",
+    "grantXp",
+    "createRescuePoint",
+    "drawRescuePoint",
     "vfxTag",
     "styleBias",
     "dominantStyleName",
     "finalStyleText",
-    "本局流派",
+    "任务清单",
   ].forEach((needle) => {
     if (!html.includes(needle)) {
       fail(`index.html missing required content: ${needle}`);
@@ -72,5 +77,5 @@ if (html) {
 }
 
 if (!process.exitCode) {
-  console.log("PASS: neon ninja demo checks passed");
+  console.log("PASS: lost colony demo checks passed");
 }
